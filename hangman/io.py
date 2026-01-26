@@ -1,10 +1,10 @@
-from game import word_ran, str_secret_word
-
-def play_game():
-    choises = 10
-    letters_list = []
-    secret_word = word_ran()
-    list_public_word = str_secret_word(secret_word)
-
-    while choises != 0:
-        pass
+def user_input():
+    while True:
+        user_letter = input("select a letter (a-z): ")
+        if len(user_letter) > 1:
+            print(f"Error! {user_letter}")
+        elif user_letter.isdigit:
+            print(f"Error! {user_letter}")
+        else:
+            return user_letter
+        

@@ -1,12 +1,11 @@
-from random import choice
-from words import list_words
+from words import word_ran, str_secret_word
 
-def word_ran():
-    secret_word = choice(list_words)
-    return secret_word
+def play_game():
+    choises = 10
+    letters_used = []
+    secret_word = word_ran()
+    list_public_word = str_secret_word(secret_word)
 
-def str_secret_word(secret_word):
-    list_public_word = []
-    for _ in range(len(secret_word)):
-        list_public_word.append("_")
-    return list_public_word
+    while choises != 0:
+        print(" ".join(list_public_word))
+        print(f"the list of letters used is: {" , ".join(letters_used)}")
