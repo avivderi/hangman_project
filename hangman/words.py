@@ -1,10 +1,10 @@
 from random import choice
 
 list_words = [
-    "בננה",
-    "טלפון",
-    "מטוס"
-]
+    "banana",
+    "telephone",
+    "plane"
+    ]
 
 
 def word_ran():
